@@ -23,16 +23,23 @@ export const footerContent = {
   },
 
   services: [
+    
     {
-      day: "Domingos",
-      time: "4:00 PM",
-      name: "Escuela dominical y servicio evangelístico",
+        day: "Domingos",
+        time: "4:00 PM",
+        name: "Escuela dominical y servicio evangelístico",
     },
     {
-      day: "Martes",
-      time: "7:00 PM",
-      name: "Servicio evangelístico y de avivamiento",
+        day: "Martes",
+        time: "7:00 PM",
+        name: "Oración y estudio bíblico",
     },
+    {
+        day: "Sábados",
+        time: "7:00 PM",
+        name: "Servicio evangelístico y de avivamiento",
+    },
+
   ],
 
   contact: {
