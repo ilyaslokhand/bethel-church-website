@@ -24,11 +24,6 @@ export const footerContent = {
 
   services: [
     {
-      day: "sábado",
-      time: "7:00 PM",
-      name: "Oración y estudio bíblico",
-    },
-    {
       day: "Domingos",
       time: "4:00 PM",
       name: "Escuela dominical y servicio evangelístico",
