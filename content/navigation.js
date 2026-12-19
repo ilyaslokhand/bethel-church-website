@@ -15,6 +15,10 @@ export const navigationLinks = [
     label: "Visita",
     href: "/visit",
   },
+  {
+    label: "Dar",
+    href: "/dar",
+}
 ];
 
 export const contactLink = {
