@@ -1,7 +1,7 @@
 import SubsplashGivingForm from "@/components/sections/SubsplashGivingForm";
 
 export const metadata = {
-    title: "Dar | Bethel",
+    title: "Dar ",
     description:
         "Apoya la misión de Bethel a través de tus diezmos y ofrendas.",
 };
